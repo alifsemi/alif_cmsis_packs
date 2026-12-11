@@ -2,9 +2,9 @@
 <index schemaVersion="1.0.0" xs:noNamespaceSchemaLocation="PackIndex.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema-instance">
   <vendor>AlifSemiconductor</vendor>
   <url>https://github.com/alifsemi/alif_cmsis_packs/raw/main/</url>
-  <timestamp>2026-11-30T10:00:00</timestamp>
+  <timestamp>2026-12-12T01:08:00</timestamp>
   <pindex>
-    <pdsc vendor="AlifSemiconductor" url="https://raw.githubusercontent.com/alifsemi/alif_ensemble-cmsis-dfp/v2.2.1/" name="Ensemble" version="2.2.1" />
+    <pdsc vendor="AlifSemiconductor" url="https://github.com/alifsemi/alif_ensemble-cmsis-dfp/raw/main/" name="Ensemble" version="2.3.0" />
     <pdsc vendor="AlifSemiconductor" url="https://github.com/alifsemi/alif_ensemble-Azure-RTOS/releases/download/v1.3.1/" name="AzureRTOS" version="1.3.1" />
     <pdsc vendor="AlifSemiconductor" url="https://github.com/alifsemi/alif_ensemble-Azure-RTOS/raw/main" name="ThreadX" version="2.0.0" />
     <pdsc vendor="AlifSemiconductor" url="https://github.com/alifsemi/alif_ensemble-FreeRTOS-Components/raw/main/" name="FreeRTOSComponents" version="1.0.0" />
